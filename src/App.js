@@ -1,24 +1,32 @@
-
 import './App.css';
+
 
 function App() {
   return (
     <div className="App">
       
-        <div className="signup-container">
-      <form className="signup-box">
-        <h2>Create Account</h2>
+      <div className="login-box">
 
-        <input type="text" placeholder="Full Name" required />
-        <input type="email" placeholder="Email Address" required />
-        <input type="password" placeholder="Create Password" required />
-        <input type="password" placeholder="Confirm Password" required />
+        <h2>Login Page</h2>
 
-        <button type="submit">Sign Up</button>
-      </form>
-    </div>
+        <div className="input-group">
+          <label>Email:</label>
+          <input type="email" placeholder="Enter your email" required />
+        </div>
 
-      
+        <div className="input-group">
+          <label>Password:</label>
+          <input type="password" placeholder="Enter your password" required />
+        </div>
+
+        <button>Login</button>
+
+        <p>
+          Don't have an account? <a href="/signup">Signup</a>
+
+        </p>
+
+      </div>
     </div>
   );
 }
