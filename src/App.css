@@ -1,38 +1,60 @@
-.App {
+.signup-container {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #ff8abe, #ffc6e3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.signup-box {
+  width: 360px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.signup-box h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #ffffff;
+  font-weight: 700;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.signup-box input {
+  width: 100%;
+  padding: 13px;
+  margin: 10px 0;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  font-size: 15px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.signup-box input:focus {
+  background: rgba(255, 255, 255, 0.9);
+  border-left: 4px solid #ff6aac;
+  transition: 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
+.signup-box button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #ff6aac;
+  color: #fff;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.signup-box button:hover {
+  background: #e05595;
 }
